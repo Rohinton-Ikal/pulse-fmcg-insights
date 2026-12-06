@@ -1,0 +1,16 @@
+{
+  "name": "fmcg-commercial-insights-dashboard-tests",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Browser checks for the generated PULSE dashboard (Playwright, pinned)",
+  "scripts": {
+    "test": "node test_dashboard.js build/fmcg_dashboard.html build",
+    "install-browser": "playwright install chromium"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  },
+  "engines": {
+    "node": ">=22 <23"
+  }
+}
