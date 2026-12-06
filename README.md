@@ -53,4 +53,4 @@ More screenshots
 Products	Customers
 Segments	Demand and forecasts
 
-PULSE is a working name for this independent portfolio project. · Rohinton Ikal · LinkedIn · Portfolio
+PULSE is a working name for this independent portfolio project. · Rohinton Ikal rohintonikal@gmail.com· LinkedIn https://www.linkedin.com/in/rohinton-ikal/· Portfolio https://rohinton.netlify.app/
